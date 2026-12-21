@@ -23,5 +23,5 @@ Hook için `ig-reel` skill'indeki formüller; carousel kapağı için `ig-carous
 | CepİK | cepik | İzin, köprü tatili, maaş, kıdem hesaplayıcıları |
 | Kelime Ustası | kelime-ustasi | Türkçe-İngilizce kelime oyunu |
 
-Android uygulamaları Google Play'de ücretsiz; iOS "yakında App Store'da".
+Android uygulamaları Google Play'de ücretsiz. Pixel POP, Otonot ve Matematik Heyecanı App Store'da da yayında; diğerleri için iOS "yakında App Store'da".
 Bir ayda her uygulama en fazla 2 kez öne çıkar; yeni güncellemesi olan (bilgi bankasında notu olan) önceliklidir.
