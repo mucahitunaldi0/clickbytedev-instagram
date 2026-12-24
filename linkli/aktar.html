@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="tr"><meta charset="utf-8"><title>aktar</title>
+<body>Aktarılıyor...
+<script>
+// Business Suite sekmesine (opener) repo içindeki bir görseli gönderir: aktar.html?f=icerik/<id>/1.jpg
+(async () => {
+  const f = new URLSearchParams(location.search).get('f');
+  const b = await (await fetch('../' + f)).blob();
+  const buf = await b.arrayBuffer();
+  window.opener.postMessage({cbd: true, name: f.split('/').slice(-2).join('-'), type: b.type, buf}, 'https://business.facebook.com', [buf]);
+  document.body.textContent = 'Gönderildi: ' + f + ' (' + b.size + ' bayt)';
+})();
+</script>
